@@ -2,7 +2,6 @@ import React, { useState, useRef, useEffect } from "react";
 import Dashboard from "./component/Dashboard";
 import EmployeeDashboard from "./component/EmployeeDashboard";
 import Login from "./component/Login";
-import './App.css';
 
 function App() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
@@ -41,7 +40,7 @@ const loginRef = useRef(null);
   };
 
   return (
-    <div className="App">
+    <div className="min-h-screen min-h-[100dvh] w-full overflow-x-hidden bg-slate-50">
       {isAuthenticated ? (
         // decide dashboard type based on stored role
         localStorage.getItem("role") === "employee" ? (
