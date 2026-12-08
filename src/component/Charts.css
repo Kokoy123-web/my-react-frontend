@@ -19,7 +19,7 @@
   font-size: 20px;
   font-weight: 700;
   color: #1f2937;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
 }
 
 .chart-wrapper {
@@ -294,4 +294,19 @@
   color: #6b7280;
   font-weight: 500;
 }
+
+/* ===== Animated chart enhancements ===== */
+.chart-container { animation: fadeInUp 0.5s ease both; }
+.bar { animation: barGrow 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both; transform-box: fill-box; transform-origin: bottom; }
+.line-path { stroke-dasharray: 1000; animation: lineDraw 1.6s ease both; }
+.line-point { animation: scaleIn 0.4s ease both; }
+.pie-slice { animation: scaleIn 0.6s ease both; transform-box: fill-box; transform-origin: center; }
+.timeline-item { animation: fadeInUp 0.5s ease both; }
+.timeline-item:nth-child(1) { animation-delay: 0.05s; }
+.timeline-item:nth-child(2) { animation-delay: 0.1s; }
+.timeline-item:nth-child(3) { animation-delay: 0.15s; }
+.timeline-item:nth-child(4) { animation-delay: 0.2s; }
+.timeline-item:nth-child(5) { animation-delay: 0.25s; }
+.timeline-item:nth-child(6) { animation-delay: 0.3s; }
+.timeline-dot { animation: pulse 2.4s ease-in-out infinite; }
 

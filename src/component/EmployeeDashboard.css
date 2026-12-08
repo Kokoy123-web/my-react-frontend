@@ -2,7 +2,7 @@
   display: flex;
   min-height: 100vh;
   min-height: 100dvh;
-  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   background: linear-gradient(135deg, #f0f7f4 0%, #e8f5e8 25%, #d4edda 50%, #c3e6cb 75%, #b8dfc3 100%);
   overflow-x: hidden;
   width: 100%;
@@ -120,7 +120,7 @@
   font-size: 14px;
   font-weight: 500;
   transition: all 0.2s ease;
-  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 .ed-top-navbar-logout:hover {
@@ -1227,3 +1227,34 @@
 }
 
 
+
+/* ===== Redesign: motion & polish ===== */
+.ed-card,
+.ed-card-timeinout,
+.ed-card-days,
+.ed-card-rate,
+.ed-card-payslip {
+  animation: fadeInUp 0.5s ease both;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.ed-card:hover,
+.ed-card-timeinout:hover,
+.ed-card-days:hover,
+.ed-card-rate:hover,
+.ed-card-payslip:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+}
+.ed-summary-row > *:nth-child(1) { animation-delay: 0.05s; }
+.ed-summary-row > *:nth-child(2) { animation-delay: 0.12s; }
+.ed-summary-row > *:nth-child(3) { animation-delay: 0.19s; }
+.ed-summary-row > *:nth-child(4) { animation-delay: 0.26s; }
+.ed-progress-fill { transition: width 0.8s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.ed-top-navbar-logout { transition: all 0.25s ease; }
+.ed-top-navbar-logout:hover { transform: translateY(-1px); }
+.ed-nav-item { transition: background-color 0.2s ease, transform 0.2s ease; }
+.ed-nav-item:hover { transform: translateX(2px); }
+.ed-quick-btn-primary,
+.ed-quick-btn-secondary { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.ed-quick-btn-primary:hover,
+.ed-quick-btn-secondary:hover { transform: translateY(-1px); }

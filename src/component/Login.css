@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
   --login-green: #1b5e20;
@@ -12,7 +12,7 @@
 }
 
 .login-page {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
   padding: 0;
   margin: 0;
   min-height: 100vh;
@@ -626,3 +626,52 @@
     min-height: 44px;
   }
 }
+
+/* ===== Redesign: motion & polish ===== */
+.login-bg-circle { animation: float 8s ease-in-out infinite; }
+.login-bg-circle--1 { animation-delay: 0s; }
+.login-bg-circle--2 { animation-delay: 1.2s; }
+.login-bg-circle--3 { animation-delay: 0.6s; }
+.login-bg-circle--4 { animation-delay: 1.8s; }
+.login-bg-circle--5 { animation-delay: 2.4s; }
+
+.login-left-title,
+.login-left-desc,
+.login-feature-item {
+  animation: fadeInUp 0.6s ease both;
+}
+.login-left-title { animation-delay: 0.1s; }
+.login-left-desc { animation-delay: 0.2s; }
+.login-feature-item:nth-child(1) { animation-delay: 0.3s; }
+.login-feature-item:nth-child(2) { animation-delay: 0.4s; }
+.login-feature-item:nth-child(3) { animation-delay: 0.5s; }
+
+.login-card { animation: scaleIn 0.5s ease both; animation-delay: 0.15s; }
+.login-role-btn { transition: all 0.25s ease; }
+.login-role-btn:hover { transform: translateY(-1px); }
+.login-role-btn.is-active { animation: pulse 2s ease-in-out; }
+
+.login-input-group .form-control:focus {
+  box-shadow: 0 0 0 4px rgba(46, 125, 50, 0.18);
+  border-color: #2e7d32;
+}
+
+.login-btn {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.login-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(46, 125, 50, 0.35); }
+.login-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,0.35) 50%, transparent 70%);
+  background-size: 200% 100%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.login-btn:hover::after { opacity: 1; animation: shimmer 1.2s linear infinite; }
+
+.login-feature-icon { transition: transform 0.3s ease; }
+.login-feature-item:hover .login-feature-icon { transform: scale(1.12) rotate(-4deg); }
