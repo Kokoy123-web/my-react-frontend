@@ -381,6 +381,33 @@
   line-height: 1.5;
 }
 
+/* Enhanced responsive + design polish */
+.login-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.login-card {
+  backdrop-filter: blur(6px);
+}
+
+.login-left-inner {
+  max-width: 460px;
+}
+
+/* Tablet */
+@media (max-width: 991.98px) and (min-width: 768px) {
+  .login-left-inner {
+    max-width: 380px;
+  }
+  .login-left-title {
+    font-size: 1.45rem;
+  }
+  .login-card {
+    max-width: 400px;
+  }
+}
+
 /* Responsive */
 @media (max-width: 991.98px) {
   .login-left {
@@ -449,5 +476,153 @@
 
   .remember-me span {
     font-size: 0.75rem;
+  }
+}
+
+/* ===== Enhanced responsive (mobile-first polish) ===== */
+@media (max-width: 767.98px) {
+  .login-page .row {
+    flex-direction: column;
+  }
+
+  .login-left {
+    min-height: 200px;
+    padding: 1.25rem 1rem 1rem;
+  }
+
+  .login-left-inner {
+    max-width: 100%;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .login-left-hero {
+    flex-direction: row;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .login-left-copy {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .login-left-title {
+    font-size: 1.15rem;
+  }
+
+  .login-left-desc {
+    font-size: 0.8rem;
+    max-width: 100%;
+  }
+
+  .login-brand-ring {
+    width: 60px;
+    height: 60px;
+  }
+
+  .login-brand-icon {
+    font-size: 1.6rem;
+  }
+
+  .login-feature-list {
+    display: none;
+  }
+
+  .login-right {
+    padding: 1rem 0.75rem 2rem;
+    min-height: auto;
+  }
+
+  .login-card {
+    max-width: 100%;
+    border-radius: 14px;
+  }
+
+  .login-card-body {
+    padding: 1.25rem 1rem 1rem;
+  }
+
+  .login-role-btn {
+    min-height: 44px;
+    font-size: 0.78rem;
+  }
+
+  .login-input-group .form-control,
+  .login-input-group .input-group-text {
+    font-size: 16px;
+  }
+
+  .login-btn {
+    min-height: 48px;
+    font-size: 0.95rem;
+  }
+
+  .login-card-footer {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .login-left {
+    min-height: 150px;
+  }
+
+  .login-left-title {
+    font-size: 1.05rem;
+  }
+
+  .login-left-desc {
+    display: none;
+  }
+
+  .login-brand-ring {
+    width: 52px;
+    height: 52px;
+  }
+
+  .login-brand-icon {
+    font-size: 1.4rem;
+  }
+
+  .login-right {
+    padding: 0.75rem 0.6rem 1.5rem;
+  }
+
+  .login-card-body {
+    padding: 1rem 0.85rem 0.85rem;
+  }
+
+  .login-welcome-title {
+    font-size: 1.1rem;
+  }
+
+  .login-signin-title {
+    font-size: 1rem;
+  }
+
+  .login-role-toggle .col-6 {
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+
+  .login-role-btn span {
+    font-size: 0.72rem;
+  }
+
+  .forgot-password,
+  .remember-me span {
+    font-size: 0.75rem;
+  }
+}
+
+/* Touch targets */
+@media (hover: none) and (pointer: coarse) {
+  .login-role-btn,
+  .login-btn,
+  .login-password-toggle,
+  .forgot-password {
+    min-height: 44px;
   }
 }
